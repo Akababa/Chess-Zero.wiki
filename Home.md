@@ -6,7 +6,7 @@ Welcome to the chess-alpha-zero wiki!
 * Adjudicating games by material to speed up training.
 * Multithreaded MCTS: Still CPU/lock bound in Python
 
-#TODO:
+# TODO:
 * Implement MCTS in C++
 * 
 
