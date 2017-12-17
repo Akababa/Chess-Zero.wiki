@@ -9,5 +9,3 @@ Welcome to the chess-alpha-zero wiki!
 # TODO:
 * Implement MCTS in C++
 * 
-
-Latest branch: https://github.com/Akababa/chess-alpha-zero/tree/master
