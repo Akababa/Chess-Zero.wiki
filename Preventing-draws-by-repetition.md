@@ -1,4 +1,5 @@
-So there is the problem of every game drawing by repetition... 
+So there is the problem of every game drawing by repetition...
+I don't know much about ML but I guess this is similar to the situation in generative adversarial networks where both sides are performing "well enough" that no training is happening, so maybe research there for a solution.
 
 ### Possible causes
 * Same model on both sides (duh)
