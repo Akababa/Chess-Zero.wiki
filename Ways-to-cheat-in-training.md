@@ -1,0 +1,4 @@
+Here are the top ways to cheat during training if you don't have 5000 TPUs:
+
+1. Train naked network on another chess engine's output, or just write your own evaluation function.
+2. Adjudicate games during self-play based on heuristics like material
