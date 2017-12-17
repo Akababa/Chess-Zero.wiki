@@ -12,3 +12,4 @@ I don't know much about ML but I guess this is similar to the situation in gener
 * Train white and black separately with a color plane
 * Augment training data with SL
 * Adjudicate the drawn matches
+* Keep training (fake it til you make it)
