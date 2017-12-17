@@ -6,4 +6,4 @@ Welcome to the chess-alpha-zero wiki!
 * Adjudicating games by material to speed up training.
 * Multithreaded MCTS: Still CPU/lock bound in Python. todo: C++ implementation
 
-Latest branch: https://github.com/Akababa/chess-alpha-zero/tree/opts
+Latest branch: https://github.com/Akababa/chess-alpha-zero/tree/master
