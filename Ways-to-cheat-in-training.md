@@ -4,3 +4,4 @@ Here are the top ways to cheat during training if you don't have 5000 TPUs:
 2. Adjudicate games during self-play based on heuristics like material
 3. Train only on positions where the network makes blunders (check with engine). Thus reducing noise during training. 
 4. Instead of self-play, use engine vs. network games. 
+5. Set loss weight of policy to 0.1 and replace values by your own heuristic.
