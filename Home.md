@@ -9,3 +9,6 @@ Welcome to the chess-alpha-zero wiki!
 # TODO:
 * Implement MCTS in C++
 * 
+
+# Goals:
+* Get a model that beats the materialistic MCTS agent
