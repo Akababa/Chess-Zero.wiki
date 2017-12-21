@@ -6,7 +6,7 @@ Welcome to the chess-alpha-zero wiki!
 * No history, just 18x8x8 input. Simple and reduces overfitting (in theory)
 * Adjudicating games by material to speed up training.
 * Training on the material value and messing around with loss weights
-* Multithreaded MCTS: Still CPU/lock bound in Python
+* Multithreaded MCTS: CPU/lock bound in Python, and just slow even with multiple workers running. However I finally maxed out my GPU usage so "good enough" for now.
 
 # TODO:
 * Implement MCTS in C++
