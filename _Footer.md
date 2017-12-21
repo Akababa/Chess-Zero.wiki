@@ -1,1 +1,1 @@
-Latest branch: https://github.com/Akababa/chess-alpha-zero/tree/master
+Current branch: https://github.com/Akababa/chess-alpha-zero/tree/nohistory
