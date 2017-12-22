@@ -21,8 +21,13 @@ Welcome to the chess-alpha-zero wiki!
 
 # TODO:
 * Implement MCTS in C++
-* Try 5x5 convs in the first few layers. Proposed: Transfer initialize, padding first conv layer to 5x5. 
 * Variable regularization....
+* Try 5x5 convs in the first few layers
+
+# Proposed model growth timeline:
+* Transfer initialize, padding only the first conv layer to 5x5 and leaving all residuals.
+* If it goes well I can convert the first residual block, then the second, etc. until it's too slow or it stops helping.
+* Then I just add more 3x3 residuals at the back before the output heads, initialized to 0 (the identity for res blocks).
 
 # Goals:
 * Get a model that beats the materialistic MCTS agent
