@@ -21,6 +21,7 @@ Welcome to the chess-alpha-zero wiki!
 
 # TODO:
 * Implement MCTS in C++
+* Try 5x5 convs in the first few layers
 * Variable regularization....
 
 # Goals:
