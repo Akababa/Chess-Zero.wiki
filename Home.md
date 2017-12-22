@@ -21,7 +21,7 @@ Welcome to the chess-alpha-zero wiki!
 
 # TODO:
 * Implement MCTS in C++
-* Try 5x5 convs in the first few layers
+* Try 5x5 convs in the first few layers. Proposed: Transfer initialize, padding first conv layer to 5x5. 
 * Variable regularization....
 
 # Goals:
