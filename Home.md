@@ -2,11 +2,22 @@ Welcome to the chess-alpha-zero wiki!
 
 # What I'm doing on this fork:
 
-* ~~Input: Positions are 12x8x8 binary feature planes, for last 8 positions. 5 auxiliary 8x8 constant planes for 4 castling flags and 50-move rule for total of 101x8x8. Side to move is always on the bottom of the board.~~
-* No history, just 18x8x8 input. Simple and reduces overfitting (in theory)
-* Adjudicating games by material to speed up training.
-* Training on the material value and messing around with loss weights
-* Multithreaded MCTS: CPU/lock bound in Python, and just slow even with multiple workers running. However I finally maxed out my GPU usage so "good enough" for now.
+### Model:
+* Input: 12 planes for pieces, 4 planes for castling, 1 plane for 50 move rule and 1 plane for en-passant (no history, flip-color transform) Simple and reduces overfitting (in theory)
+* Hidden: conv3-256 + 7 residual, batchnorms in between (total 15 conv layers)
+* Output: 1968-wide vector for policy, scalar for value
+
+### Speed improvements:
+* All workers are multithreaded/multiprocess
+* SL and opt are especially fast, loading thousands of games in minutes which is great for collecting more data!
+* self-play/eval/uci are also several times faster.
+
+### SL techniques:
+* Weight policy by ELO
+* Training on the material value of position
+
+### Other:
+* Extraneous bias removal
 
 # TODO:
 * Implement MCTS in C++
