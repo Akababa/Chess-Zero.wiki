@@ -10,7 +10,7 @@ Welcome to the chess-alpha-zero wiki!
 
 # TODO:
 * Implement MCTS in C++
-* 
+* Variable regularization....
 
 # Goals:
 * Get a model that beats the materialistic MCTS agent
