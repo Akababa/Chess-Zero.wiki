@@ -2,7 +2,7 @@ Welcome to the chess-alpha-zero wiki!
 
 # What I'm doing on this fork:
 
-### Model:
+### Model: [Diagram](https://github.com/Akababa/Chess-Zero/blob/nohistory/model.png)
 * Input: 12 planes for pieces, 4 planes for castling, 1 plane for 50 move rule and 1 plane for en-passant (no history, flip-color transform). Simple and reduces overfitting (in theory)
 * Hidden: conv3-256 + 7 residual, batchnorms in between (total 15 conv layers)
 * Output: 1968-wide vector for policy, scalar for value
