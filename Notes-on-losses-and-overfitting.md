@@ -1,5 +1,14 @@
 ## Policy
 1. A network that predicts uniform policy every time will incur a cross-entropy loss of ln(C) where C is the number of categories. Here C=1968 so an "upper bound" of 7.585 loss.
+2. Conversely, if your loss is L, your model generally picks from the top e^L moves.
+
+| Loss  | Top x moves |
+|-------|-------------|
+| 0     | 1           |
+| 0.693 | 2           |
+| 1.099 | 3           |
+| 1.386 | 4           |
+| 1.609 | 5           |
 
 ## Value
 1. Self play keeps resigning
