@@ -9,6 +9,7 @@
 | 1.099 | 3           |
 | 1.386 | 4           |
 | 1.609 | 5           |
+| 3.555 | 35          |
 
 ## Value
 1. Self play keeps resigning
